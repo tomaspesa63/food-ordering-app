@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Ordering App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+    <h2 class="logo">Foodie.</h2>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">My Cart 🛒</a>
+    </div>
+</nav>
+        <h1>Food Ordering App</h1>
+        <p>Order your favorite food!</p>
+    </header>
+<section class="hero">
+    <div class="hero-content">
+        <p class="hero-tag">FRESH & DELICIOUS</p>
+        <h2>Delicious Food, Delivered To You!</h2>
+        <p>
+            Enjoy your favorite meals, freshly prepared
+            and ready to make your day better.
+        </p>
+        <a href="#menu" class="hero-btn">Explore Menu</a>
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+            alt="Delicious food"
+        >
+    </div>
+</section>
+    <main>
+
+        <!-- Products Section -->
+        <section id="menu">
+
+            <h2>Our Menu</h2>
+
+            <div id="products"></div>
+
+        </section>
+
+        <!-- Cart Section -->
+        <section id="cart">
+
+            <h2>Your Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <h3>
+                Total:
+                <span id="total">0</span> EGP
+            </h3>
+
+            <button id="checkout-btn" onclick="checkout()">
+                Checkout
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
